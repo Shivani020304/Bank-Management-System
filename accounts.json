@@ -1,0 +1,20 @@
+[
+    {
+        "name": "ram",
+        "balance": 800,
+        "account_number": 1001,
+        "account_type": "Savings",
+        "transections": [
+            {
+                "type": "Initial Deposit",
+                "amount": 1000,
+                "balance_after": 1000
+            },
+            {
+                "type": "Withdraw",
+                "amount": 200,
+                "balance_after": 800
+            }
+        ]
+    }
+]
