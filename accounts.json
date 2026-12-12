@@ -1,20 +1,14 @@
 [
     {
         "name": "ram",
-        "balance": 800,
+        "balance": 3300.0,
         "account_number": 1001,
-        "account_type": "Savings",
-        "transections": [
-            {
-                "type": "Initial Deposit",
-                "amount": 1000,
-                "balance_after": 1000
-            },
-            {
-                "type": "Withdraw",
-                "amount": 200,
-                "balance_after": 800
-            }
-        ]
+        "account_type": "Savings"
+    },
+    {
+        "name": "rohit",
+        "balance": 9000.0,
+        "account_number": 1002,
+        "account_type": "Savings"
     }
 ]
