@@ -255,17 +255,3 @@ while True:
     else:
         print("Invalid Input...Please try again !")
     
-
-# Account = {
-#     "name":"Shivani",
-#     "Account_no":1001,
-#     "Balance":10000,
-#     "Account Type":"Savings"    
-# }
-
-# print("Current Balance:",Account["Balance"])
-
-# deposit_amount = int(input("Enter Deposit Amount: "))
-
-# Account["Balance"] += deposit_amount
-# print("Updated Balance:",Account["Balance"])
