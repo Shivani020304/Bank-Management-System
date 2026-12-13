@@ -105,7 +105,7 @@ def load_accounts():
         print("Accounts loaded successfully!")
 
     except FileNotFoundError:
-        print("No previous account data found.")
+        print("No previous account data found !")
 
 
 
