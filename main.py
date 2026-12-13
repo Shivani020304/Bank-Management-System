@@ -84,7 +84,7 @@ def create_account():
 
     elif account_choice == 2:
         account_type = "Current"
-        print("Current Account created !")
+        print("Your Current Account created !")
 
     else:
         print("Invalid Account Type")
