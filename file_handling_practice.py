@@ -4,7 +4,8 @@ student = {
     "name": "Shivani",
     "age": 22,
     "course": "Python",
-    "city":"Bhopal"
+    "city":"Bhopal",
+    "pincode":462003
 }
 
 with open("student.json", "w") as file:
