@@ -158,7 +158,7 @@ def withdraw_money():
         if account_number == account["account_number"] :
     
             if withdraw_amount > account["balance"]:
-                print("Insufficient Balance !")
+                print("Insufficient Balance Try Again !")
                 return
     
             account["balance"] -= withdraw_amount
@@ -179,7 +179,7 @@ def withdraw_money():
 def check_balance():
             
     
-    account_number = get_positive_integer("Enter Account Number: ")
+    account_number = get_positive_integer("Enter your Account Number: ")
     if account_number is None:
         return
             
